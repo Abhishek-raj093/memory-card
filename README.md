@@ -18,9 +18,13 @@
 
 ## 🌟 Overview
 
-Memory Card Game is a responsive browser-based matching game built with React and Vite. Players flip cards to find every matching fruit pair while tracking their matched pairs and move count.
+Memory Card Game is a responsive browser-based matching game built with React 19 and Vite 7. It challenges players to uncover and remember the positions of 16 fruit cards, find all 8 matching pairs, and complete the board in as few moves as possible.
 
-The experience includes animated card flips, matched-card highlights, a completion message, and a responsive layout for desktop and mobile screens.
+At the start of each game, the cards are shuffled automatically and presented face-down. Selecting a card reveals it, and choosing a second card triggers a match check. Matching cards remain visible and receive a highlighted matched style, while different cards turn face-down again after a short delay. A move is counted after the second card of each pair is selected.
+
+The interface tracks the player's matched-pair score and move count in a dedicated game header. When every pair is found, a congratulations panel appears with the total number of moves used. Players can start a fresh round at any time through the **New Game** button, which resets the counters and shuffles the cards again.
+
+The game uses reusable React components and a custom game-logic hook. Its animated card transitions, 4-column grid, and mobile breakpoints provide a consistent experience across desktop, tablet, and phone screens.
 
 Key features include:
 
