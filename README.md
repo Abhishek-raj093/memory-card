@@ -1,4 +1,4 @@
-# Memory Card Game
+# 🎮 Memory Card Game
 
 <p align="center">
   <img src="public/Hero.png" alt="Memory Card Game screenshot" />
